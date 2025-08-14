@@ -1,0 +1,48 @@
+
+body{
+    background-color: rgb(98, 2, 93);
+    margin-top: 80px;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.im{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+    
+}
+#home{
+    background-color: rgba(219, 86, 231, 0.656);
+    font-size:xx-large;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.but{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+   
+}
+#button{
+        font-size:xx-large;
+        background-color: rgb(243, 247, 248);
+        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+#row{
+    display: flex;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
